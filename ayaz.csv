@@ -1,0 +1,51 @@
+Date,Category,Value,Product,Sales,Region
+2024-01-03,Electronics,249.99,Wireless Mouse,18,North
+2024-01-05,Home,39.50,Ceramic Mug Set,32,South
+2024-01-08,Apparel,29.99,Cotton T-Shirt,45,East
+2024-01-10,Beauty,18.75,Hand Cream,27,West
+2024-01-12,Books,14.99,Travel Journal,21,Central
+2024-01-15,Electronics,79.00,Bluetooth Speaker,16,East
+2024-01-17,Home,54.25,Desk Lamp,13,North
+2024-01-19,Apparel,64.99,Denim Jacket,11,South
+2024-01-22,Beauty,32.00,Face Serum,24,Central
+2024-01-24,Books,22.50,Cookbook,19,West
+2024-01-26,Electronics,499.00,Tablet,7,South
+2024-01-29,Home,27.99,Throw Pillow,28,East
+2024-02-01,Apparel,39.50,Running Shoes,15,West
+2024-02-03,Beauty,12.99,Lip Balm,38,North
+2024-02-06,Books,18.00,Sketchbook,26,Central
+2024-02-08,Electronics,129.99,Keyboard,12,West
+2024-02-10,Home,89.00,Coffee Maker,9,South
+2024-02-13,Apparel,24.50,Baseball Cap,31,East
+2024-02-15,Beauty,45.00,Hair Dryer,8,Central
+2024-02-17,Books,11.99,Mystery Novel,34,North
+2024-02-20,Electronics,59.99,Webcam,14,Central
+2024-02-22,Home,16.75,Storage Basket,22,West
+2024-02-24,Apparel,49.00,Hoodie,17,North
+2024-02-26,Beauty,21.50,Body Lotion,29,South
+2024-02-28,Books,26.99,Recipe Cards,18,East
+2024-03-02,Electronics,899.00,Laptop,5,North
+2024-03-04,Home,34.99,Bedding Set,10,Central
+2024-03-06,Apparel,19.99,Socks Pack,42,West
+2024-03-08,Beauty,28.00,Shampoo Set,23,East
+2024-03-10,Books,16.50,Reading Light,20,South
+2024-03-12,Electronics,39.99,Phone Stand,25,South
+2024-03-14,Home,119.00,Air Purifier,6,North
+2024-03-16,Apparel,74.50,Winter Coat,8,Central
+2024-03-18,Beauty,9.99,Makeup Brush,36,West
+2024-03-20,Books,32.00,Board Game,14,East
+2024-03-22,Electronics,149.50,Smart Watch,9,East
+2024-03-24,Home,12.50,Water Bottle,40,South
+2024-03-26,Apparel,34.00,Light Sweater,21,North
+2024-03-28,Beauty,26.75,Conditioner,19,Central
+2024-03-30,Books,8.99,Notepad Set,37,West
+2024-04-01,Electronics,69.00,Router,11,West
+2024-04-03,Home,44.99,Wall Clock,15,East
+2024-04-05,Apparel,55.00,Leather Belt,13,South
+2024-04-07,Beauty,38.50,Perfume,7,North
+2024-04-09,Books,20.00,Language Guide,16,Central
+2024-04-11,Electronics,24.99,USB Hub,30,Central
+2024-04-13,Home,72.00,Blender,8,West
+2024-04-15,Apparel,27.50,Canvas Tote,24,East
+2024-04-17,Beauty,15.00,Face Mask Set,33,South
+2024-04-19,Books,29.99,Art Album,12,North
